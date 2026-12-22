@@ -1,0 +1,16 @@
+# Dart
+.dart_tool/
+.pub-cache/
+build/
+coverage/
+pubspec.lock
+
+# Signing material and state: never commit these.
+keys/
+*.private.json
+*.key
+*.serial
+*.serial.lock
+*.serial.*.tmp
+*.minisig
+*.sig
